@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const Edunity());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class Edunity extends StatelessWidget {
+  const Edunity({super.key});
 
   // This widget is the root of your application.
   @override
